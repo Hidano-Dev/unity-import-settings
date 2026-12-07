@@ -1,5 +1,11 @@
 {
   "dependencies": {
+    "com.hidano.import-settings": {
+      "version": "file:com.hidano.import-settings",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {}
+    },
     "com.unity.bindings.openimageio": {
       "version": "1.0.2",
       "depth": 1,

@@ -1,0 +1,16 @@
+{
+  "name": "com.hidano.import-settings",
+  "version": "0.1.0",
+  "displayName": "Import Settings",
+  "description": "アセットのインポート時に、制作で日常的に使うインポート設定を自動で適用する Editor 拡張です。\n\n- AudioClip: Preload Audio Data を常に有効化（初回再生時ではなくシーン読み込み時・アプリ起動時にまとめて読み込む）",
+  "unity": "6000.0",
+  "author": {
+    "name": "Hidano"
+  },
+  "keywords": [
+    "import",
+    "importer",
+    "postprocessor",
+    "audio"
+  ]
+}
